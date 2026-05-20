@@ -1,0 +1,44 @@
+{
+  "body": [
+    {
+      "header": {
+        "title": "Cho thuê nhà nguyên căn Gò Vấp giá tốt",
+        "star": 4,
+        "class": { "classType": "Nhà nguyên căn" },
+        "address": "25 Phan Văn Trị, Gò Vấp, TP.HCM",
+        "attributes": {
+          "price": "10 triệu/tháng",
+          "acreage": "90 m²",
+          "published": "Hôm nay",
+          "hashtag": "#NC001"
+        }
+      },
+      "images": ["https://example.com/nhachothue1.jpg"],
+      "overview": {
+        "content": [
+          { "name": "Mã tin:", "content": "NC001" },
+          { "name": "Khu vực", "content": "Gò Vấp" },
+          { "name": "Loại tin rao:", "content": "Nhà cho thuê" },
+          { "name": "Đối tượng thuê:", "content": "Gia đình, nhóm bạn" },
+          { "name": "Gói tin:", "content": "Tin thường" },
+          { "name": "Ngày đăng:", "content": "12/04/2025" },
+          { "name": "Ngày hết hạn:", "content": "12/05/2025" }
+        ]
+      },
+      "contact": {
+        "content": [
+          { "name": "Liên hệ:", "content": "Anh Bình" },
+          { "name": "Điện thoại:", "content": "0906789123" },
+          { "name": "Zalo", "content": "0906789123" }
+        ]
+      },
+      "mainContent": {
+        "content": [
+          "Nhà 1 trệt 1 lầu, 2 phòng ngủ, 2 toilet.",
+          "Hẻm xe hơi, gần chợ, trường học.",
+          "Có sẵn máy lạnh, máy nước nóng."
+        ]
+      }
+    }
+  ]
+}

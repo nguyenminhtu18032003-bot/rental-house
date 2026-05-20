@@ -1,0 +1,44 @@
+{
+  "body": [
+    {
+      "header": {
+        "title": "Cho thuê mặt bằng kinh doanh mặt tiền Quận 5",
+        "star": 5,
+        "class": { "classType": "Mặt bằng kinh doanh" },
+        "address": "100 Trần Hưng Đạo, Quận 5, TP.HCM",
+        "attributes": {
+          "price": "20 triệu/tháng",
+          "acreage": "40 m²",
+          "published": "Hôm qua",
+          "hashtag": "#MB001"
+        }
+      },
+      "images": ["https://example.com/matbang1.jpg"],
+      "overview": {
+        "content": [
+          { "name": "Mã tin:", "content": "MB001" },
+          { "name": "Khu vực", "content": "Quận 5" },
+          { "name": "Loại tin rao:", "content": "Cho thuê mặt bằng" },
+          { "name": "Đối tượng thuê:", "content": "Kinh doanh, văn phòng" },
+          { "name": "Gói tin:", "content": "Tin VIP" },
+          { "name": "Ngày đăng:", "content": "11/04/2025" },
+          { "name": "Ngày hết hạn:", "content": "11/05/2025" }
+        ]
+      },
+      "contact": {
+        "content": [
+          { "name": "Liên hệ:", "content": "Chị Mai" },
+          { "name": "Điện thoại:", "content": "0987654321" },
+          { "name": "Zalo", "content": "0987654321" }
+        ]
+      },
+      "mainContent": {
+        "content": [
+          "Mặt bằng đẹp, khu dân cư đông đúc.",
+          "Phù hợp mở shop, văn phòng đại diện.",
+          "Hợp đồng tối thiểu 1 năm."
+        ]
+      }
+    }
+  ]
+}

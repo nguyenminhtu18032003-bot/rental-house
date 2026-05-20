@@ -1,0 +1,44 @@
+{
+  "body": [
+    {
+      "header": {
+        "title": "Phòng trọ sinh viên gần Đại học Bách Khoa",
+        "star": 4,
+        "class": { "classType": "Phòng trọ sinh viên" },
+        "address": "45 Lý Thường Kiệt, Q.10, TP.HCM",
+        "attributes": {
+          "price": "2.5 triệu/tháng",
+          "acreage": "18 m²",
+          "published": "Hôm nay",
+          "hashtag": "#PT001"
+        }
+      },
+      "images": ["https://example.com/phongtro1.jpg"],
+      "overview": {
+        "content": [
+          { "name": "Mã tin:", "content": "PT001" },
+          { "name": "Khu vực", "content": "Quận 10" },
+          { "name": "Loại tin rao:", "content": "Cho thuê phòng trọ" },
+          { "name": "Đối tượng thuê:", "content": "Sinh viên" },
+          { "name": "Gói tin:", "content": "Tin thường" },
+          { "name": "Ngày đăng:", "content": "12/04/2025" },
+          { "name": "Ngày hết hạn:", "content": "12/05/2025" }
+        ]
+      },
+      "contact": {
+        "content": [
+          { "name": "Liên hệ:", "content": "Anh Cường" },
+          { "name": "Điện thoại:", "content": "0912345678" },
+          { "name": "Zalo", "content": "0912345678" }
+        ]
+      },
+      "mainContent": {
+        "content": [
+          "Phòng sạch sẽ, có cửa sổ thoáng mát.",
+          "Miễn phí wifi, có chỗ để xe an ninh.",
+          "Không chung chủ, giờ giấc tự do."
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "body": [
+    {
+      "header": {
+        "title": "Cho thuê căn hộ mini Quận 1 đầy đủ tiện nghi",
+        "star": 5,
+        "class": { "classType": "Căn hộ mini" },
+        "address": "123 Lê Lợi, Quận 1, TP.HCM",
+        "attributes": {
+          "price": "5 triệu/tháng",
+          "acreage": "30 m²",
+          "published": "Hôm nay",
+          "hashtag": "#CH001"
+        }
+      },
+      "images": ["https://example.com/apartment1a.jpg", "https://example.com/apartment1b.jpg"],
+      "overview": {
+        "content": [
+          { "name": "Mã tin:", "content": "CH001" },
+          { "name": "Khu vực", "content": "Quận 1" },
+          { "name": "Loại tin rao:", "content": "Cho thuê căn hộ" },
+          { "name": "Đối tượng thuê:", "content": "Sinh viên, NVVP" },
+          { "name": "Gói tin:", "content": "Tin thường" },
+          { "name": "Ngày đăng:", "content": "12/04/2025" },
+          { "name": "Ngày hết hạn:", "content": "12/05/2025" }
+        ]
+      },
+      "contact": {
+        "content": [
+          { "name": "Liên hệ:", "content": "Nguyễn Văn A" },
+          { "name": "Điện thoại:", "content": "0909123456" },
+          { "name": "Zalo", "content": "0909123456" }
+        ]
+      },
+      "mainContent": {
+        "content": [
+          "Căn hộ mini đầy đủ nội thất.",
+          "Gần chợ, trường học, trung tâm thương mại.",
+          "Có bảo vệ 24/7, giờ giấc tự do."
+        ]
+      }
+    },
+    {
+      "header": {
+        "title": "Cho thuê căn hộ cao cấp Vinhomes Central Park",
+        "star": 4,
+        "class": { "classType": "Căn hộ cao cấp" },
+        "address": "208 Nguyễn Hữu Cảnh, Bình Thạnh, TP.HCM",
+        "attributes": {
+          "price": "15 triệu/tháng",
+          "acreage": "70 m²",
+          "published": "Hôm qua",
+          "hashtag": "#CH002"
+        }
+      },
+      "images": ["https://example.com/apartment2a.jpg"],
+      "overview": {
+        "content": [
+          { "name": "Mã tin:", "content": "CH002" },
+          { "name": "Khu vực", "content": "Bình Thạnh" },
+          { "name": "Loại tin rao:", "content": "Cho thuê căn hộ" },
+          { "name": "Đối tượng thuê:", "content": "Người nước ngoài" },
+          { "name": "Gói tin:", "content": "Tin VIP" },
+          { "name": "Ngày đăng:", "content": "10/04/2025" },
+          { "name": "Ngày hết hạn:", "content": "10/05/2025" }
+        ]
+      },
+      "contact": {
+        "content": [
+          { "name": "Liên hệ:", "content": "Trần Thị B" },
+          { "name": "Điện thoại:", "content": "0934567890" },
+          { "name": "Zalo", "content": "0934567890" }
+        ]
+      },
+      "mainContent": {
+        "content": [
+          "Căn hộ cao cấp 2PN, view sông Sài Gòn.",
+          "Đầy đủ tiện ích nội khu: hồ bơi, gym, spa.",
+          "Ưu tiên khách thuê dài hạn."
+        ]
+      }
+    }
+  ]
+}
